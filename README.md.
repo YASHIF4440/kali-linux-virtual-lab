@@ -1,0 +1,62 @@
+# Virtual Lab Setup – Kali Linux
+## Ethical Hacking Internship
+
+### 1. System Requirements
+- Minimum 8 GB RAM recommended.
+- 30 GB free disk space.
+- Enable virtualization in BIOS if required.
+
+### 2. Install VirtualBox
+- Download VirtualBox from the official website.
+- Install VirtualBox on your computer.
+
+### 3. Download Kali Linux
+- Visit https://www.kali.org/get-kali/
+- Download the official Kali Linux VirtualBox image.
+- Do not download from third-party websites.
+
+### 4. Import Virtual Machine
+- Open VirtualBox.
+- Import the downloaded Kali Linux image.
+- Allocate 2–4 GB RAM.
+- Allocate 2 CPU cores.
+- Start the virtual machine.
+
+### 5. Login and Update
+- Log in to Kali Linux.
+- Change the default password.
+- Open the terminal and run:
+
+```bash
+sudo apt update
+sudo apt full-upgrade -y
+```
+
+### 6. Network Configuration
+
+**NAT:**
+Allows Kali Linux to access the internet through the host computer.
+
+**Host-only:**
+Allows communication between the host computer and virtual machine.
+
+**Bridged:**
+Connects the virtual machine directly to the physical network.
+
+### 7. Create Snapshot
+- Open VirtualBox.
+- Select the Kali Linux virtual machine.
+- Open Snapshots.
+- Create a snapshot named `clean install`.
+
+### 8. Why Must a Practice Lab Be Isolated?
+
+A practice lab must be isolated to protect the main computer and personal data. Ethical hacking experiments may involve potentially harmful files or commands. An isolated virtual machine provides a safe environment for learning and testing. It prevents accidental damage to the host operating system and other networks. Therefore, isolation is important for safe and responsible cybersecurity practice.
+
+### 9. Conclusion
+
+The Kali Linux virtual lab provides a safe environment for learning ethical hacking and cybersecurity. VirtualBox helps us practice without affecting the main operating system.
+
+### Official Resources
+- Kali Linux: https://www.kali.org/
+- VirtualBox: https://www.virtualbox.org/
